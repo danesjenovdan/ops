@@ -31,7 +31,7 @@ resources:
   - backups/db/backup-consul-trebnje.yaml
   - backups/db/backup-consul-trzic.yaml
   - backups/db/backup-danesjenovdan-si.yaml
-  - backups/db/backup-deletion-archive-mariadb.yaml
+  - backups/db/backup-deletion-archive-maria.yaml
   - backups/db/backup-deletion-archive-pg.yaml
   - backups/db/backup-disco.yaml
   - backups/db/backup-dobrodelen.yaml
