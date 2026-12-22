@@ -31,6 +31,13 @@ spec:
         - name: postgresql-persistent-storage
           persistentVolumeClaim:
             claimName: postgresql-djnd-pvc
+        # fix for crashes that showed up as out of disk,
+        # but it's actually out of this shared memory thing
+        # TODO 01a29801-9a7f-738b-8341-900e2dd5fbc7
+        - name: dshm
+          emptyDir:
+            medium: Memory
+            sizeLimit: 1Gi
       containers:
         - name: postgresql-djnd
           image: postgis
@@ -38,6 +45,8 @@ spec:
             - name: postgresql-persistent-storage
               mountPath: /var/lib/postgresql/data
               subPath: pgdata
+            - name: dshm
+              mountPath: /dev/shm
           envFrom:
             - secretRef:
                 name: postgresql-auth
