@@ -1,0 +1,27 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: backup-deletion-archive-pg
+spec:
+  schedule: 49 2 * * *
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+          - name: backup-deletion-archive-pg
+            image: backup-pg-16
+            args:
+            - /bin/bash
+            - /do_backup.sh
+            envFrom:
+              - secretRef:
+                  name: secrets-backup-common
+              - secretRef:
+                  name: secrets-backup-postgres
+            env:
+              - name: DATABASE_NAME
+                value: deletion_archive
+              - name: S3_BACKUP_PATH
+                value: s3://djnd-backups
+          restartPolicy: OnFailure
