@@ -86,16 +86,16 @@ resources:
 images:
   - name: backup-mariadb
     newName: rg.fr-par.scw.cloud/djnd/backup-mariadb
-    newTag: '183495f79a17564cc238fd45b60529706732f9d2'
+    newTag: '30ec5cac763d0f9ad3e44e7af627cf7501f8aec2'
   - name: clickhouse-backup
     newName: rg.fr-par.scw.cloud/djnd/clickhouse-backup
-    newTag: '183495f79a17564cc238fd45b60529706732f9d2'
+    newTag: '30ec5cac763d0f9ad3e44e7af627cf7501f8aec2'
   - name: backup-pg-16
     newName: rg.fr-par.scw.cloud/djnd/backup-pg-16
-    newTag: '183495f79a17564cc238fd45b60529706732f9d2'
+    newTag: '30ec5cac763d0f9ad3e44e7af627cf7501f8aec2'
   - name: backups-cleaner
     newName: rg.fr-par.scw.cloud/djnd/backups-cleaner
-    newTag: '183495f79a17564cc238fd45b60529706732f9d2'
+    newTag: '30ec5cac763d0f9ad3e44e7af627cf7501f8aec2'
   - name: backup-static-files
     newName: rg.fr-par.scw.cloud/djnd/backup-static-files
-    newTag: '183495f79a17564cc238fd45b60529706732f9d2'
+    newTag: '30ec5cac763d0f9ad3e44e7af627cf7501f8aec2'
